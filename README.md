@@ -99,4 +99,4 @@ For standard title casing, run **Title Case** first, then **Lowercase small word
 
 ## License
 
-Add the license of your choice here (for example MIT).
+MIT
