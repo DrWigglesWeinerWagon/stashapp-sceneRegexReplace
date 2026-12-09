@@ -1,0 +1,126 @@
+#srr-open-button.srr-toolbar-btn {
+  margin-left: 8px;
+  font-size: 12px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+#srr-open-button.srr-floating {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1030;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 767px) {
+  #srr-open-button.srr-floating {
+    bottom: 4.5rem;
+  }
+}
+
+#srr-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow-y: auto;
+  padding: 2rem 1rem;
+}
+
+.srr-dialog {
+  background: #30404d;
+  color: #f5f8fa;
+  border-radius: 6px;
+  padding: 1.25rem;
+  width: 100%;
+  max-width: 900px;
+}
+
+.srr-dialog .srr-row {
+  margin-bottom: 0.75rem;
+}
+
+.srr-dialog .srr-row > label:first-child,
+.srr-dialog .srr-row > strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.srr-dialog .srr-inline {
+  display: inline-block;
+  margin-right: 1rem;
+  margin-bottom: 0;
+}
+
+.srr-fields-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.srr-preset-wrap {
+  min-width: 220px;
+}
+
+.srr-preset-wrap .srr-preset {
+  width: 100%;
+}
+
+.srr-muted {
+  opacity: 0.7;
+}
+
+.srr-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.srr-status {
+  margin: 0.5rem 0;
+  min-height: 1.5em;
+}
+
+.srr-preview {
+  max-height: 45vh;
+  overflow-y: auto;
+}
+
+.srr-change {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.5rem 0;
+}
+
+.srr-scene {
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.srr-field {
+  font-size: 0.8em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.srr-diff pre {
+  margin: 0.1rem 0;
+  padding: 0.25rem 0.5rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: inherit;
+  border-radius: 3px;
+}
+
+.srr-before {
+  background: rgba(219, 55, 55, 0.25);
+}
+
+.srr-after {
+  background: rgba(15, 153, 96, 0.25);
+}

@@ -1,0 +1,8 @@
+name: Scene Regex Replace
+description: Apply a regular expression find/replace to selected fields of the scenes loaded on the current Scenes page (with preview).
+version: 0.2.0
+ui:
+  javascript:
+    - sceneRegexReplace.js
+  css:
+    - sceneRegexReplace.css

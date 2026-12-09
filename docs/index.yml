@@ -1,0 +1,8 @@
+- id: sceneRegexReplace
+  name: Scene Regex Replace
+  metadata:
+    description: "Apply a regular expression find/replace to selected fields of the scenes loaded on the current Scenes page (with preview)."
+  version: 0.2.0
+  date: 2026-12-09 20:31:33
+  path: sceneRegexReplace.zip
+  sha256: 0794a4ed4f7ad404525e7a11c2e9da236819442307475a74b7906dad8e8eec90
