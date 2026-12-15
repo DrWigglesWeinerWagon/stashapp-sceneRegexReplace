@@ -1,8 +1,9 @@
 /*
  * Scene Regex Replace
- * Version: 0.2.0
+ * Version: 0.2.1
  *
  * Changelog
+ *   0.2.1  Guard against the script being run twice (Stash can re-run plugin scripts).
  *   0.2.0  Toolbar placement next to SceneTagger, case escapes (\U \L \E \u \l),
  *          Preset dropdown (Title Case etc.), "u" flag, link-based scene detection.
  *   0.1.0  Initial version.
@@ -10,7 +11,11 @@
 (function () {
   "use strict";
 
-  const VERSION = "0.2.0";
+  // Stash can re-run plugin scripts while it polls tasks; running twice would stack page observers.
+  if (window.__sceneRegexReplaceLoaded) return;
+  window.__sceneRegexReplaceLoaded = true;
+
+  const VERSION = "0.2.1";
   const BTN_ID = "srr-open-button";
 
   const FIELDS = [

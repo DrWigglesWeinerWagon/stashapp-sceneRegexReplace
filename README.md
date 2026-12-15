@@ -2,7 +2,7 @@
 
 A [Stash](https://github.com/stashapp/stash) UI plugin that applies a regular-expression find/replace to selected fields of the scenes loaded on the current **Scenes** page, with a preview before anything is written.
 
-Version: **0.2.0**
+Version: **0.2.1**
 
 ## Features
 
@@ -94,6 +94,7 @@ For standard title casing, run **Title Case** first, then **Lowercase small word
 
 ## Changelog
 
+- **0.2.1**: Guard against the script being run twice.
 - **0.2.0**: Toolbar placement next to SceneTagger, case escapes (`\U \L \E \u \l`), Preset dropdown, `u` flag, link-based scene detection.
 - **0.1.0**: Initial version.
 
