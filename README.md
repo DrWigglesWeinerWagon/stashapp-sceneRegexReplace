@@ -100,4 +100,4 @@ For standard title casing, run **Title Case** first, then **Lowercase small word
 
 ## License
 
-MIT
+Released under the MIT License.
